@@ -1,0 +1,46 @@
+🔧 CORRECTED GITHUB DEPLOYMENT COMMANDS
+
+═══════════════════════════════════════════════════════
+
+📍 CURRENT REMOTE: https://github.com/atharv1296/Verifix-Kyc-Module.git
+📍 TARGET REMOTE:  https://github.com/Pruthviraj141/AML-Verifix.git
+
+═══════════════════════════════════════════════════════
+
+⚡ STEP-BY-STEP COMMANDS TO RUN:
+═══════════════════════════════════════════════════════
+
+# 1. Remove old remote and add correct one
+git remote remove origin
+git remote add origin https://github.com/Pruthviraj141/AML-Verifix.git
+
+# 2. Configure git user
+git config user.name "Pruthviraj"
+git config user.email "your-email@example.com"
+
+# 3. Add all files including firebase_config.json
+git add .
+
+# 4. Commit with message
+git commit -m "PICT Hack KYC System - Complete deployment with Firebase config"
+
+# 5. Set main branch and force push
+git branch -M main
+git push -u origin main --force
+
+═══════════════════════════════════════════════════════
+
+🎯 COMPLETE ONE-LINE COMMAND:
+═══════════════════════════════════════════════════════
+
+git remote remove origin && git remote add origin https://github.com/Pruthviraj141/AML-Verifix.git && git config user.name "Pruthviraj" && git config user.email "your-email@example.com" && git add . && git commit -m "PICT Hack KYC System - Complete deployment with Firebase config" && git branch -M main && git push -u origin main --force
+
+═══════════════════════════════════════════════════════
+
+✅ VERIFY REMOTE AFTER CHANGES:
+═══════════════════════════════════════════════════════
+
+git remote -v
+# Should show: https://github.com/Pruthviraj141/AML-Verifix.git
+
+═══════════════════════════════════════════════════════

@@ -1,0 +1,80 @@
+🚀 GITHUB DEPLOYMENT COMMANDS - PICT HACK PROJECT
+
+═══════════════════════════════════════════════════════
+
+📍 REPOSITORY: https://github.com/Pruthviraj141/AML-Verifix.git
+
+═══════════════════════════════════════════════════════
+
+⚡ COMPLETE DEPLOYMENT COMMANDS (Run these in order):
+═══════════════════════════════════════════════════════
+
+# 1. Navigate to project
+cd "d:/PICT HACK/PICT HACK"
+
+# 2. Initialize git and setup remote
+git init
+git remote add origin https://github.com/Pruthviraj141/AML-Verifix.git
+
+# 3. Configure git user
+git config user.name "Pruthviraj"
+git config user.email "your-email@example.com"
+
+# 4. Add all files
+git add .
+
+# 5. Commit with message
+git commit -m "PICT Hack KYC System - Initial deployment with Firebase config"
+
+# 6. Set main branch and force push
+git branch -M main
+git push -u origin main --force
+
+═══════════════════════════════════════════════════════
+
+🌐 IMMEDIATE DEPLOYMENT OPTIONS:
+═══════════════════════════════════════════════════════
+
+RAILWAY (Recommended - 2 minutes):
+1. Go to https://railway.app
+2. Sign up with GitHub
+3. Click "New Project" → "Deploy from GitHub repo"
+4. Select: Pruthviraj141/AML-Verifix
+5. Set PORT=8000
+6. Deploy automatically!
+
+RENDER (Alternative - 5 minutes):
+1. Go to https://render.com
+2. Sign up with GitHub
+3. New Web Service → Connect GitHub repo
+4. Select: AML-Verifix
+5. Build: pip install -r requirements.txt
+6. Start: uvicorn main:app --host 0.0.0.0 --port $PORT
+
+═══════════════════════════════════════════════════════
+
+🎯 ONE-LINE DEPLOYMENT:
+═══════════════════════════════════════════════════════
+
+# Copy and paste this entire command:
+cd "d:/PICT HACK/PICT HACK" && git init && git remote add origin https://github.com/Pruthviraj141/AML-Verifix.git && git config user.name "Pruthviraj" && git config user.email "your-email@example.com" && git add . && git commit -m "PICT Hack KYC System - Initial deployment with Firebase config" && git branch -M main && git push -u origin main --force
+
+═══════════════════════════════════════════════════════
+
+✅ VERIFICATION:
+═══════════════════════════════════════════════════════
+
+# Check GitHub repository
+git remote -v
+
+# Check commit history
+git log --oneline
+
+# Verify files pushed
+curl -s https://api.github.com/repos/Pruthviraj141/AML-Verifix/contents
+
+═══════════════════════════════════════════════════════
+
+🎉 SUCCESS = GitHub repo updated + Live deployment URL!
+
+═══════════════════════════════════════════════════════
